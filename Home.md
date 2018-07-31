@@ -1,1 +1,1 @@
-Welcome to the personal-wiki wiki!
+Оставим это как главную страницу
